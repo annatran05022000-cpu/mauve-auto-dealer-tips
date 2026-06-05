@@ -1,0 +1,16 @@
+
+baseURL = "/"
+languageCode = "en-us"
+title = "Mauve Auto Dealer Tips"
+theme = "custom"
+
+[params]
+  description = "Digital marketing and lead gen for auto dealerships, mechanics, and car service businesses."
+  author = "Editorial Team"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5
